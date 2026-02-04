@@ -1,0 +1,14 @@
+{
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "eslint": "^9.39.2",
+    "globals": "^17.0.0",
+    "husky": "^9.1.7",
+    "prettier": "3.8.0"
+  },
+  "scripts": {
+    "prepare": "husky", 
+    "prettier:write": "npx prettier --write hw_lesson12/test-formatting.js",
+    "eslint:lesson12": "npx eslint hw_lesson12/test-formatting.js"
+  }
+}
