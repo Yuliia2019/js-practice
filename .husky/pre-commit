@@ -1,0 +1,2 @@
+npm run prettier:write
+npm run eslint:lesson12

@@ -5,7 +5,6 @@ describe('Get account by userId', () => {
     const userName = `TestYuliia_${Date.now()}`;
     const password = 'TestYuliia12345!';
 
-    // 1) Create user
     const createRes = await axios.post('https://bookstore.toolsqa.com/Account/v1/User', {
       userName,
       password,
